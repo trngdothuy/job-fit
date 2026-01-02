@@ -6,6 +6,7 @@ def read_text(file_path: str) -> str:
     path = Path(file_path)
     
     if path.suffix == ".pdf":
+        print("Converting pdf file..")
         return _read_pdf(path)
     else:
         return path.read_text(encoding="utf-8")

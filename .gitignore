@@ -1,1 +1,8 @@
 .venv/, venv/
+
+.DS_Store
+
+cv.pdf
+job.txt
+
+cover_letter.md

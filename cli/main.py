@@ -14,7 +14,7 @@ def main():
     cover.add_argument("resume")
     cover.add_argument("job")
     
-    args = parser.parse_arg()
+    args = parser.parse_args()
     
     if args.command == "analyze":
         resume_text = read_text(args.resume)
@@ -22,7 +22,7 @@ def main():
         result = analyze_resume(resume_text, job_text)
         print(result)
         
-    elif args.commang == "cover":
+    elif args.command == "cover":
         resume_text = read_text(args.resume)
         job_text = read_text(args.job)
         letter = generate_cover_letter(resume_text, job_text)
